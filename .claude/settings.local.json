@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(powershell.exe -Command \"Invoke-RestMethod -Uri ''http://localhost:8003/activities/book'' -Method Post -Body ''{\"\"activity_id\"\":\"\"ACT001\"\",\"\"date\"\":\"\"2025-03-16\"\",\"\"time\"\":\"\"09:00\"\",\"\"participants\"\":2,\"\"participant_name\"\":\"\"John Doe\"\",\"\"email\"\":\"\"john@example.com\"\"}'' -ContentType ''application/json'' | ConvertTo-Json\")"
+    ]
+  }
+}
